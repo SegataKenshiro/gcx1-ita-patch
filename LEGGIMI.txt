@@ -1,0 +1,34 @@
+Game Center CX: Arino no Chōsenjō — traduzione italiana (versione di prova)
+==========================================================================
+
+Questa è una patch: contiene solo le differenze, NON il gioco. Serve la propria copia
+della cartuccia giapponese, estratta in un file .nds.
+
+ROM di partenza (giapponese, codice YCXJ, 32 MB)
+  CRC32  50A86710
+  MD5    086521d549415b83876c4866a30d1e0d
+  SHA-1  3ceb4f1be9181a629fe61f5a7c0bda08064c5d42
+
+ROM che si ottiene
+  CRC32  4BBEB998
+  SHA-1  39231808861dc56750e950db251c05bf648a775f
+
+Come si applica
+  - Windows: Delta Patcher o xdelta UI. Si sceglie la ROM giapponese, poi gcx1-ita.xdelta.
+  - Mac e Linux, da terminale:
+      xdelta3 -d -s "rom giapponese.nds" gcx1-ita.xdelta "gcx1-ita.nds"
+  Se la patch si rifiuta di partire, la ROM di partenza non è quella giusta: controllare il CRC32.
+
+Cosa è tradotto
+  Il gioco principale (camera, dialoghi, lettere di sfida, Allenamento, riviste, libretti,
+  record, titolo, introduzione, nome, appunti, test audio, finale e titoli di coda),
+  Guadia Quest (dialoghi, menu, nomi, prologo, tastiera dei nomi) e le scritte dei giochini
+  (Cosmic Gate, Haggleman 1-2-3, Rally King e Rally King SP, Star Prince).
+  Anche le copertine di libretti e riviste, i bollini e le scritte dentro le immagini delle pagine.
+  I loghi dei giochi e della trasmissione restano com'erano: sono marchi.
+
+Note
+  Versione di prova, provata nell'emulatore: titolo, nome, introduzione, prima lettera, camera, scelte,
+  sfide, riviste, istruzioni, scelta dei giochi, record, crediti, test audio; Guadia Quest (prologo,
+  titolo, nomi, primi dialoghi del re), Haggleman 3 (storia, inizio), gli altri sei giochi all'avvio.
+  Non ancora giocata fino in fondo: i giochi più avanti si sono aperti sbloccandoli a mano.
